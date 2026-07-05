@@ -50,5 +50,10 @@ Pour enregistrer une vidéo de démonstration :
 ## Régénérer la présentation
 
 ```bash
-.venv-pptx/bin/python livrables/generer_presentation.py
+bash livrables/generer_presentation.sh
 ```
+
+Le script crée automatiquement l'environnement Python et installe `python-pptx` si nécessaire.
+
+> **Note :** `python3 livrables/generer_presentation.py` ne fonctionne pas directement
+> car `python-pptx` n'est pas installé dans le Python système.

@@ -1,5 +1,8 @@
 # Codes Sources Structurés — Projet G-Lab
 
+**Réalisé par :** Abdallah ATGUIRI  
+**Date :** Juillet 2026
+
 ## Arborescence du projet
 
 ```
